@@ -1,0 +1,1311 @@
+{
+  "policy": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "ISO Homeowners 3 (HO-3) policy",
+        "note": "The most widely used standard form for owner-occupied homes in the U.S."
+      },
+      {
+        "name": "Personal Auto Policy (PAP)",
+        "note": "The standard ISO auto contract used by many personal-lines carriers."
+      },
+      {
+        "name": "Business Owners Policy (BOP)",
+        "note": "A bundled commercial policy for small businesses, offered by carriers such as The Hartford and Travelers."
+      },
+      {
+        "name": "ACORD application forms",
+        "note": "Industry-standard forms used to apply for and document policies."
+      }
+    ],
+    "workedExamples": []
+  },
+  "coverage": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Coverage A: Dwelling",
+        "note": "The part of a homeowners policy that pays to rebuild the house."
+      },
+      {
+        "name": "Bodily injury and property damage liability",
+        "note": "The core auto liability coverages, often shown as limits like 100/300/100."
+      },
+      {
+        "name": "Commercial General Liability (CGL)",
+        "note": "Covers a business's liability for third-party injury and property damage."
+      },
+      {
+        "name": "Flood coverage via NFIP",
+        "note": "Flood is excluded from standard homeowners policies and is sold through the National Flood Insurance Program."
+      }
+    ],
+    "workedExamples": []
+  },
+  "premium": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Progressive Snapshot",
+        "note": "A usage-based auto program that adjusts premium using driving data."
+      },
+      {
+        "name": "State Farm Drive Safe & Save",
+        "note": "A telematics discount program that lowers auto premium for safe driving."
+      },
+      {
+        "name": "NAIC statutory annual statement",
+        "note": "Where insurers report written and earned premium each year."
+      },
+      {
+        "name": "Rate filings",
+        "note": "Insurers file proposed rate changes with state departments of insurance before using them."
+      }
+    ],
+    "workedExamples": []
+  },
+  "claim": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Hurricane Ian (2022) claims",
+        "note": "Produced well over a million property claims, mostly in Florida."
+      },
+      {
+        "name": "GEICO and State Farm auto claims",
+        "note": "High-volume personal auto claims handled through mobile photo estimates."
+      },
+      {
+        "name": "Verisk ClaimSearch",
+        "note": "An industry database insurers use to check claims history and detect fraud."
+      },
+      {
+        "name": "Xactimate",
+        "note": "Estimating software used to price property repair claims."
+      }
+    ],
+    "workedExamples": []
+  },
+  "claim-workflow": {
+    "guide": {
+      "intro": "This walkthrough follows one home claim from the moment damage happens to final closure. The example is a storm that tears off part of a roof and lets rain into the living room, but the same steps apply to fire, water, and hail losses. Timeframes are typical, not guaranteed. Each state sets its own deadlines for claim handling, and each policy sets its own deadlines for reporting and repairs.",
+      "steps": [
+        {
+          "phase": "Phase 1: The loss",
+          "title": "Make the home safe and stop further damage",
+          "actor": "Policyholder",
+          "timeframe": "Immediately, within hours",
+          "summary": "Your first job is to keep people safe and limit the damage. Most policies require you to take reasonable steps to protect the property. The cost of those steps is usually covered as part of the claim.",
+          "details": [
+            "Call 911 or the fire department for fire, gas smell, or a structure that may collapse. Leave the home if it is unsafe.",
+            "Shut off the water at the main valve for a burst pipe. Turn off electricity or gas if you can do it safely.",
+            "Tarp a damaged roof or board up broken windows. Keep the receipts for these emergency repairs.",
+            "Photograph and video all damage before you clean up or move anything. Keep damaged items until the adjuster has seen them.",
+            "Note the time of the storm, what you saw, and any witnesses.",
+            "If you need a place to stay, keep receipts for hotels, meals, and laundry. These may be covered as loss-of-use expenses."
+          ]
+        },
+        {
+          "phase": "Phase 1: The loss",
+          "title": "First Notice of Loss (FNOL): report the claim",
+          "actor": "Policyholder, or the agent on their behalf",
+          "timeframe": "Within hours to a few days. Check your policy for the reporting deadline.",
+          "summary": "You report the loss to the insurer. This opens the claim file and starts the clock on the claim.",
+          "details": [
+            "Report by the insurer's 24-hour phone line, the mobile app, the website, or through your agent.",
+            "Have ready: policy number, date and time of loss, address, cause of loss, the areas damaged, whether anyone was hurt, and any police or fire report number.",
+            "The insurer assigns a claim number and sends a confirmation, often by text or email. Write the number down.",
+            "Prompt notice matters. Most policies require it, and a long delay can put coverage at risk.",
+            "For a large regional event, such as a hurricane, the insurer may open a catastrophe (CAT) response with separate teams and extended hours."
+          ]
+        },
+        {
+          "phase": "Phase 2: Set up and check coverage",
+          "title": "Claim setup and triage",
+          "actor": "Claims intake representative",
+          "timeframe": "Same day to one business day",
+          "summary": "The insurer confirms the policy covers this loss and sets up the claim so an adjuster can be assigned.",
+          "details": [
+            "Confirms the policy was in force on the date of loss, the named insured, and the property address.",
+            "Identifies the coverages that may respond: dwelling (the house), other structures, personal property (contents), loss of use, and liability.",
+            "Checks the cause of loss against the policy. Wind, hail, and fire are usually covered. Flood and earth movement are usually excluded and need a separate policy.",
+            "Applies the deductible. Some policies and states use a percentage deductible for wind or hurricane losses.",
+            "Sets an initial reserve, which is the insurer's estimate of what it expects to pay. Reserves are updated as the claim develops.",
+            "Assigns an adjuster. If the claim has red flags, such as a loss soon after the policy was bought, it may be referred to the special investigations unit (SIU)."
+          ]
+        },
+        {
+          "phase": "Phase 2: Set up and check coverage",
+          "title": "Reservation of rights, if coverage is unclear",
+          "actor": "Claims adjuster or coverage specialist",
+          "timeframe": "Only when needed. The letter comes early, and the investigation can take weeks.",
+          "summary": "If the insurer is not sure the loss is covered, it keeps investigating and tells you in writing that it reserves its rights. Most claims never reach this step.",
+          "details": [
+            "The reservation of rights letter names the open question, such as late reporting, damage that existed before the storm, or a possible exclusion.",
+            "It does not deny the claim. It means the insurer will keep investigating and may still decide not to pay part or all of it.",
+            "Respond in writing, keep copies, and provide any documents that answer the question."
+          ]
+        },
+        {
+          "phase": "Phase 3: Investigate and value the damage",
+          "title": "Contact and inspection",
+          "actor": "Adjuster and policyholder",
+          "timeframe": "Contact usually within 24 to 72 hours. Inspection within days to two weeks. Longer during a CAT event.",
+          "summary": "The adjuster contacts you, visits the home, and records what was damaged and why.",
+          "details": [
+            "Adjuster calls to schedule a visit and explain the process.",
+            "On site, the adjuster checks the roof, attic, walls, ceilings, floors, and contents. Water-damaged areas are checked for moisture.",
+            "Photos and measurements are taken. Roof size is often measured from aerial images, such as EagleView or Hover reports.",
+            "The adjuster sketches the floor plan and asks about the home's condition before the storm, including past repairs and maintenance. Earlier photos or invoices help.",
+            "For structural problems or disputed causes, the insurer may hire an engineer.",
+            "For water losses, a mitigation company may record moisture readings and drying logs. These records support the claim."
+          ]
+        },
+        {
+          "phase": "Phase 3: Investigate and value the damage",
+          "title": "Estimate and valuation",
+          "actor": "Adjuster, with contractor input",
+          "timeframe": "Days to a few weeks",
+          "summary": "The adjuster writes a line-item estimate of the cost to repair or replace what was damaged.",
+          "details": [
+            "The estimate is written in estimating software, such as Xactimate, with each line for materials, labor, and time. Prices come from local price lists.",
+            "Overhead and profit (O&P) is added when several trades are needed and a general contractor coordinates the work. Many states require it in this case.",
+            "Actual cash value (ACV) policies deduct depreciation for age and wear. Replacement cost value (RCV) policies pay the depreciation later, after repairs are completed.",
+            "Ordinance or law coverage, if the policy includes it, pays the extra cost of rebuilding to current building codes.",
+            "Personal property is inventoried separately. Items may be paid at ACV or RCV depending on the policy."
+          ]
+        },
+        {
+          "phase": "Phase 3: Investigate and value the damage",
+          "title": "Loss of use, if the home is not livable",
+          "actor": "Policyholder and adjuster",
+          "timeframe": "For as long as the repairs take, up to the policy limit",
+          "summary": "If the home cannot be lived in, the policy pays reasonable extra living costs while repairs are underway.",
+          "details": [
+            "Covers hotel or rental costs, extra meals, laundry, and extra mileage above your normal costs.",
+            "Keep every receipt and a log of the extra costs.",
+            "The payment is limited by the policy's loss-of-use limit, and by the time the home is repaired or the family settles elsewhere."
+          ]
+        },
+        {
+          "phase": "Phase 4: Decide and pay",
+          "title": "Coverage decision",
+          "actor": "Adjuster and claims supervisor",
+          "timeframe": "Often 30 to 40 days after proof of loss, depending on state rules",
+          "summary": "The insurer decides whether to pay, pay part, or deny the claim, and tells you in writing.",
+          "details": [
+            "Compares the cause and extent of damage with the policy wording, exclusions, and limits.",
+            "Covered: the insurer approves payment for the agreed amount.",
+            "Partly covered: the insurer pays for covered items and explains in writing what is excluded.",
+            "Denied: a written letter states the policy language relied on and the appeal options. You can ask for a review and file a complaint with the state insurance department."
+          ]
+        },
+        {
+          "phase": "Phase 4: Decide and pay",
+          "title": "First payment: ACV less deductible",
+          "actor": "Claims payments team",
+          "timeframe": "Days after the decision",
+          "summary": "The insurer issues the first payment, which is the agreed amount minus depreciation and the deductible.",
+          "details": [
+            "Payment equals the approved amount, minus depreciation under an ACV policy, minus the deductible, minus any earlier payments.",
+            "If you have a mortgage, the lender is usually named on the check. Some lenders release funds in stages as repairs are completed.",
+            "Some insurers pay by direct deposit or an online payment platform.",
+            "Partial payments can be made while the estimate is still being finalized."
+          ]
+        },
+        {
+          "phase": "Phase 5: Repair and recover depreciation",
+          "title": "Repairs, supplements, and proof of completion",
+          "actor": "Policyholder, contractor, and adjuster",
+          "timeframe": "Weeks to months. Many RCV policies require repairs within a set period, often 180 days to two years.",
+          "summary": "You repair the home. The insurer releases the held-back depreciation after the work is finished.",
+          "details": [
+            "You usually choose the contractor. Some insurers have a direct repair program with preferred contractors, but you can decline it in most states.",
+            "Be careful with anyone who asks for the full insurance payment or your deductible up front. Some states restrict these practices.",
+            "Supplements: if the contractor finds hidden damage during demolition, such as rotted subflooring, it sends a supplement request with photos and measurements to the adjuster.",
+            "To get the depreciation (holdback) under an RCV policy, send the final invoice, completion photos, and any permits to the insurer.",
+            "Keep copies of everything you send and receive."
+          ]
+        },
+        {
+          "phase": "Phase 5: Repair and recover depreciation",
+          "title": "Disputes: appraisal, public adjuster, or complaint",
+          "actor": "Policyholder, insurer, appraisers, and regulators",
+          "timeframe": "Weeks to more than a year",
+          "summary": "If you and the insurer cannot agree on the amount, the policy and state rules give you other ways to resolve it.",
+          "details": [
+            "Appraisal: each side hires an appraiser, and the two appraisers choose an umpire. In most states, the appraisal decides the amount of loss. It does not decide whether the loss is covered.",
+            "Public adjuster: a licensed professional you hire to negotiate with the insurer. Fees are a percentage of the settlement, and many states cap them.",
+            "State insurance department complaint: free to file. The regulator reviews how the claim was handled.",
+            "Litigation: a lawsuit for breach of contract or bad faith. Some states allow extra damages or attorney fees in these cases."
+          ]
+        },
+        {
+          "phase": "Phase 6: Close the claim",
+          "title": "Subrogation and salvage",
+          "actor": "Subrogation unit and salvage vendors",
+          "timeframe": "Months to years. You do not need to act on this step.",
+          "summary": "The insurer tries to recover money it paid from anyone responsible, and sells damaged items it no longer needs.",
+          "details": [
+            "Subrogation: if a contractor, a manufacturer (for example, a defective water heater), or another party caused the loss, the insurer may pursue them for the money it paid. Your deductible is usually repaid from any recovery.",
+            "Salvage: damaged materials or equipment can be sold to a salvage buyer, which lowers the net cost of the claim."
+          ]
+        },
+        {
+          "phase": "Phase 6: Close the claim",
+          "title": "Final settlement, release, and closure",
+          "actor": "Adjuster and policyholder",
+          "timeframe": "Weeks to months after repairs are done",
+          "summary": "The last amounts are paid and you sign a release. The claim is then closed.",
+          "details": [
+            "The final payment covers any remaining holdback, approved supplements, and final invoices.",
+            "A release states that the claim is settled. Read it before you sign. Signing usually ends the claim, so ask about anything you have not yet been paid.",
+            "If hidden damage shows up after closure, you can usually ask to reopen the claim within the policy's time limits."
+          ]
+        },
+        {
+          "phase": "Phase 6: Close the claim",
+          "title": "Records, claim history, and reporting",
+          "actor": "Claims system, underwriting, and actuarial teams",
+          "timeframe": "Ongoing. Claim history is usually kept about seven years.",
+          "summary": "The insurer records the outcome. The loss affects your future premiums and the insurer's financial reporting.",
+          "details": [
+            "Reserves are released and the claim status moves to closed.",
+            "The claim is reported to industry claim-history databases, such as LexisNexis CLUE. Insurers may check this history when they price or write future policies.",
+            "Claim data feeds loss reserving and pricing. For large catastrophe events, the insurer also files reinsurance recovery requests."
+          ]
+        }
+      ],
+      "diagrams": [
+        {
+          "title": "The claim lifecycle at a glance",
+          "caption": "Each decision point can send the claim back to an earlier step, for example when a reservation of rights is issued or a dispute is raised.",
+          "mermaidSource": "flowchart TD\r\n  A[\"Damage happens: storm, fire, or burst pipe\"] --> B[\"Make safe and stop further damage\"]\r\n  B --> C[\"First Notice of Loss reported\"]\r\n  C --> D[\"Claim set up and policy checked\"]\r\n  D --> E{\"Policy in force and cause covered?\"}\r\n  E -- Unclear --> H[\"Reservation of rights while investigating\"]\r\n  H --> E\r\n  E -- No --> F[\"Written denial with reasons\"]\r\n  F --> G[\"Appeal or complaint to state regulator\"]\r\n  E -- Yes --> I[\"Inspection and damage documentation\"]\r\n  I --> J[\"Estimate and valuation\"]\r\n  J --> K[\"Payment: ACV less deductible\"]\r\n  K --> L[\"Repairs and supplements\"]\r\n  L --> M{\"Agreed on the amount?\"}\r\n  M -- No --> N[\"Appraisal, public adjuster, or complaint\"]\r\n  N --> M\r\n  M -- Yes --> O[\"Depreciation released after proof of repair\"]\r\n  O --> P[\"Final release signed and claim closed\"]\r\n  P --> Q[\"Subrogation, salvage, and claim history recorded\"]"
+        },
+        {
+          "title": "Who does what, step by step",
+          "caption": "The sequence of messages between the policyholder, the insurer, and the parties who help settle the claim.",
+          "mermaidSource": "sequenceDiagram\r\n  autonumber\r\n  participant P as Policyholder\r\n  participant A as Agent\r\n  participant I as Insurer Claims\r\n  participant J as Adjuster\r\n  participant C as Restoration Contractor\r\n  participant M as Mortgage Lender\r\n  P->>A: Report storm damage\r\n  P->>I: First notice of loss by app or phone\r\n  I-->>P: Claim number and next steps\r\n  I->>J: Assign adjuster\r\n  J->>P: Contact within 24 to 72 hours\r\n  J->>P: Inspect property and document damage\r\n  J->>I: Submit estimate and reserve\r\n  I-->>P: Coverage decision and ACV payment\r\n  I->>M: Payment check includes lender\r\n  P->>C: Hire contractor and start repairs\r\n  C->>J: Supplement for hidden damage\r\n  J->>I: Approve supplement\r\n  P->>I: Proof of completion\r\n  I-->>P: Depreciation released\r\n  I-->>P: Final release and claim closed"
+        },
+        {
+          "title": "Claim status over time",
+          "caption": "The states a claim can move through. A closed claim can be reopened if hidden damage appears.",
+          "mermaidSource": "stateDiagram-v2\r\n  [*] --> Reported\r\n  Reported --> UnderReview: Set up and verified\r\n  UnderReview --> Denied: Not covered\r\n  UnderReview --> Investigating: Covered or unclear\r\n  Investigating --> Estimated: Inspection and estimate done\r\n  Estimated --> PartiallyPaid: ACV payment issued\r\n  PartiallyPaid --> Repairing: Repairs started\r\n  Repairing --> Disputed: Amount disagreed\r\n  Disputed --> Repairing: Resolved by agreement or appraisal\r\n  Denied --> Disputed: Appeal filed\r\n  Repairing --> Closed: Depreciation paid and release signed\r\n  Closed --> Reopened: Hidden damage found\r\n  Reopened --> Repairing\r\n  Closed --> [*]"
+        }
+      ]
+    },
+    "realWorldExamples": [
+      {
+        "name": "EagleView aerial roof measurements",
+        "note": "Aerial roof reports that adjusters and contractors use to measure roof size and pitch."
+      },
+      {
+        "name": "LexisNexis CLUE claims history",
+        "note": "The claim-history database that insurers check when they price or write a policy."
+      },
+      {
+        "name": "Xactimate estimating",
+        "note": "Estimating software used to build line-item repair estimates for property claims."
+      },
+      {
+        "name": "Hurricane and hail CAT response",
+        "note": "Catastrophe teams that handle claim surges after large storms, with extended hours and field staff."
+      }
+    ],
+    "workedExamples": []
+  },
+  "reserve": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Case reserves",
+        "note": "Estimates set by an adjuster for a specific open claim."
+      },
+      {
+        "name": "IBNR reserves",
+        "note": "Reserves for losses that have occurred but are not yet reported."
+      },
+      {
+        "name": "Schedule P",
+        "note": "The NAIC annual statement schedule that shows how loss reserves developed over time."
+      },
+      {
+        "name": "Asbestos and environmental reserve strengthening",
+        "note": "A well-known long-tail example where carriers repeatedly increased reserves."
+      }
+    ],
+    "workedExamples": []
+  },
+  "endorsement": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Scheduled personal property endorsement",
+        "note": "Adds higher limits for items such as jewelry and art."
+      },
+      {
+        "name": "Additional insured endorsement",
+        "note": "Common on commercial policies when a client or landlord must be covered."
+      },
+      {
+        "name": "Water backup endorsement",
+        "note": "Adds sewer and drain backup coverage that homeowners policies usually exclude."
+      },
+      {
+        "name": "Roadside assistance add-on",
+        "note": "A common auto endorsement offered by carriers such as Allstate and Nationwide."
+      }
+    ],
+    "workedExamples": []
+  },
+  "quote": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Progressive and GEICO online quote tools",
+        "note": "Let a shopper get an auto quote in a few minutes."
+      },
+      {
+        "name": "Applied Rater and EZLynx",
+        "note": "Agency software that pulls quotes from many carriers at once."
+      },
+      {
+        "name": "Comparative raters for independent agents",
+        "note": "Show one risk priced across several carriers side by side."
+      },
+      {
+        "name": "LexisNexis and Verisk data prefill",
+        "note": "Fills in vehicle, driver, and property details to speed up quoting."
+      }
+    ],
+    "workedExamples": []
+  },
+  "insured-risk": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "A single-family home in a coastal Florida ZIP code",
+        "note": "A typical wind and flood exposure used in property underwriting."
+      },
+      {
+        "name": "A fleet of delivery vans",
+        "note": "A commercial auto risk rated on vehicle count, use, and driver records."
+      },
+      {
+        "name": "A restaurant",
+        "note": "A small commercial risk with fire, liability, and food-spoilage exposures."
+      },
+      {
+        "name": "CoreLogic and Verisk property data",
+        "note": "Commercial sources of roof, construction, and hazard data used to assess a risk."
+      }
+    ],
+    "workedExamples": []
+  },
+  "loss-event": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Hurricane Katrina (2005)",
+        "note": "A landmark catastrophe that reshaped property insurance and reinsurance pricing."
+      },
+      {
+        "name": "Northridge earthquake (1994)",
+        "note": "Led many California insurers to stop writing new homeowners policies."
+      },
+      {
+        "name": "2021 Texas winter storm (Uri)",
+        "note": "Caused widespread freeze and burst-pipe losses."
+      },
+      {
+        "name": "PCS catastrophe designations",
+        "note": "Verisk's Property Claim Services numbers industry-wide events above a loss threshold."
+      }
+    ],
+    "workedExamples": []
+  },
+  "policy-lifecycle": {
+    "guide": {
+      "intro": "This walkthrough follows one homeowners policy from the first quote through its renewal a year later. Auto and commercial policies follow the same path, with a few extra steps noted below. Notice periods and allowed reasons for cancellation are set by each state, so the timeframes here are typical, not universal.",
+      "steps": [
+        {
+          "phase": "Phase 1: Shop and apply",
+          "title": "Request a quote",
+          "actor": "Prospective policyholder, with an agent, broker, or the insurer's website",
+          "timeframe": "Minutes to a few days",
+          "summary": "The buyer gives basic facts about themselves and the property. The insurer uses those facts, plus outside data, to produce a price for a set of coverages.",
+          "details": [
+            "The buyer gives the address, year built, square footage, roof age and type, construction, and any past claims.",
+            "Many insurers prefill property details from third-party property data, so the buyer only confirms or corrects them.",
+            "The buyer picks coverage limits, a deductible, and optional endorsements such as water backup or scheduled jewelry.",
+            "A quote is a price offer, not coverage. It is usually valid for 30 to 60 days and can change once the insurer verifies the facts."
+          ]
+        },
+        {
+          "phase": "Phase 1: Shop and apply",
+          "title": "Underwriting review",
+          "actor": "Underwriter, often helped by automated rules",
+          "timeframe": "Instant for simple risks, days or weeks for complex ones",
+          "summary": "The insurer decides whether to accept the risk and at what price. Most personal-lines applications are approved by rules automatically. Unusual ones go to a human underwriter.",
+          "details": [
+            "Orders reports: claim history (CLUE), a credit-based insurance score where state law allows it, and a motor vehicle record for auto.",
+            "Checks hazard data such as wildfire, flood zone, wind, hail, and distance to the nearest fire station.",
+            "Applies eligibility rules. Examples are roof age limits, no prior dog-bite claims, or no unrepaired damage.",
+            "Approves, declines, or makes a counter-offer, such as a higher deductible or a wind exclusion.",
+            "Commercial accounts usually go through a broker, who sends the submission to several insurers. Complex risks may need an engineering or loss-control survey."
+          ]
+        },
+        {
+          "phase": "Phase 2: Bind and issue",
+          "title": "Bind coverage",
+          "actor": "Agent with binding authority, or the insurer",
+          "timeframe": "Same day",
+          "summary": "Binding is the moment coverage starts. The insurer is now on the risk, even before the full policy document exists.",
+          "details": [
+            "The buyer signs the application and makes the first payment or down payment.",
+            "The agent issues a binder, a short temporary contract that proves coverage until the policy is issued.",
+            "For a home purchase, the lender needs proof of insurance before closing. The agent sends an evidence of insurance form naming the mortgagee.",
+            "False answers on the application can let the insurer void the policy later, so accuracy at this step matters."
+          ]
+        },
+        {
+          "phase": "Phase 2: Bind and issue",
+          "title": "Issue the policy",
+          "actor": "Insurer's policy administration system",
+          "timeframe": "Within days to a few weeks of binding",
+          "summary": "The insurer produces the formal contract and sends it to the policyholder and to anyone else with an interest in the property.",
+          "details": [
+            "The declarations page lists the named insured, address, policy period, coverages, limits, deductibles, and premium.",
+            "The policy forms and endorsements that make up the contract are attached.",
+            "The mortgagee is listed so claim checks include the lender, and the lender receives renewal and cancellation notices.",
+            "Auto policies also produce ID cards, which many states require drivers to carry."
+          ]
+        },
+        {
+          "phase": "Phase 3: During the term",
+          "title": "Billing and payment",
+          "actor": "Policyholder, insurer billing team, and sometimes the mortgage servicer",
+          "timeframe": "Throughout the term",
+          "summary": "The policyholder pays in full or by installments. Many homeowners pay through an escrow account run by their mortgage servicer.",
+          "details": [
+            "Pay plans include paid in full, monthly, quarterly, or escrow billing. Installment plans often add a small fee per payment.",
+            "A missed payment triggers a notice of cancellation for nonpayment. Most states require at least 10 days' notice before coverage ends.",
+            "If the policyholder pays before the cancellation date, coverage continues. Some insurers also reinstate shortly after, with or without a gap."
+          ]
+        },
+        {
+          "phase": "Phase 3: During the term",
+          "title": "Post-bind verification",
+          "actor": "Underwriter and inspection vendor",
+          "timeframe": "Usually within the first 60 days",
+          "summary": "After binding, the insurer checks that the property matches the application. Problems found here can change the price or end the policy.",
+          "details": [
+            "An exterior inspection or aerial image checks the roof, hazards such as a trampoline or an unfenced pool, and overall upkeep.",
+            "If the facts differ, the insurer may re-rate the policy, require repairs by a deadline, or cancel it.",
+            "Many states let insurers cancel a new policy for almost any reason during the first 60 days. After that, cancellation is limited to specific reasons such as nonpayment or fraud."
+          ]
+        },
+        {
+          "phase": "Phase 3: During the term",
+          "title": "Mid-term changes (endorsements)",
+          "actor": "Policyholder or agent requests, and the insurer processes",
+          "timeframe": "Any time during the term",
+          "summary": "When something changes, the policy is amended by an endorsement instead of being rewritten.",
+          "details": [
+            "Common changes are adding a car or driver, raising a dwelling limit after a renovation, scheduling new jewelry, or changing the mortgagee after a refinance.",
+            "The premium is adjusted pro rata. A change halfway through a 12-month term costs or saves half of the annual difference.",
+            "Each endorsement creates a new version of the declarations page."
+          ]
+        },
+        {
+          "phase": "Phase 3: During the term",
+          "title": "Premium audit (commercial policies)",
+          "actor": "Premium auditor",
+          "timeframe": "After the policy period ends",
+          "summary": "Workers' comp and general liability premiums are based on estimates of payroll or sales. An audit replaces the estimate with the actual figures.",
+          "details": [
+            "The auditor reviews payroll records, sales, or subcontractor costs for the expired term.",
+            "If actual exposure was higher than estimated, the insured owes additional premium. If lower, they get a refund.",
+            "Personal-lines policies, such as homeowners and auto, are not audited."
+          ]
+        },
+        {
+          "phase": "Phase 4: Ending a policy early",
+          "title": "Cancellation",
+          "actor": "Policyholder or insurer",
+          "timeframe": "Any time, with the notice the state requires",
+          "summary": "Either side can end a policy before its expiration date. The rules differ depending on who cancels.",
+          "details": [
+            "Policyholder cancellation: the insured asks to cancel, for example after selling the home. Most insurers refund the unused premium pro rata. Some subtract a short-rate penalty.",
+            "Insurer cancellation: allowed only for reasons the state permits, such as nonpayment, fraud, material misrepresentation, or a major increase in hazard.",
+            "The insurer must send written notice to the insured and the mortgagee. Common notice periods are 10 days for nonpayment and 20 to 30 days for other reasons.",
+            "A mortgaged home without insurance gets force-placed coverage bought by the lender. It is usually more expensive and protects only the lender's interest."
+          ]
+        },
+        {
+          "phase": "Phase 5: Renewal",
+          "title": "Renewal review",
+          "actor": "Underwriter, actuarial rate changes, and automated rules",
+          "timeframe": "60 to 90 days before expiration",
+          "summary": "Before the term ends, the insurer decides whether to offer another term and at what price.",
+          "details": [
+            "New rates filed with the state regulator apply at renewal, so the premium can change even with no claims.",
+            "Claims during the term, new hazard data, or a fresh inspection can change the price or the terms.",
+            "Many policies apply inflation guard, which raises the dwelling limit each year to keep up with rebuilding costs.",
+            "The insurer may offer a conditional renewal, for example with a higher wind deductible or a required roof replacement."
+          ]
+        },
+        {
+          "phase": "Phase 5: Renewal",
+          "title": "Renewal offer or non-renewal",
+          "actor": "Insurer, then the policyholder",
+          "timeframe": "Notice typically 30 to 60 days before expiration, longer in some states",
+          "summary": "The insurer either sends a renewal offer or a notice that it will not renew.",
+          "details": [
+            "A renewal offer shows the new premium and any changes. Most personal policies renew automatically when the bill is paid.",
+            "A non-renewal notice must give the reason in many states, and must arrive before a state-set deadline.",
+            "Some states ban or limit non-renewals after disasters. California, for example, has issued one-year moratoriums in ZIP codes near large wildfires.",
+            "A homeowner who can't find coverage in the normal market can turn to the state's residual market, such as a FAIR plan or Citizens in Florida."
+          ]
+        },
+        {
+          "phase": "Phase 5: Renewal",
+          "title": "Renew, shop, or lapse",
+          "actor": "Policyholder and agent",
+          "timeframe": "By the expiration date",
+          "summary": "The policyholder accepts the renewal, moves to another insurer, or lets the policy lapse.",
+          "details": [
+            "If the renewal is paid, a new term starts and the cycle repeats from the billing step.",
+            "Independent agents often shop the account with other insurers when the price rises sharply.",
+            "A lapse leaves a gap in coverage. Gaps raise future prices, especially for auto, and a mortgage lender will force-place coverage.",
+            "Everything that happened during the term, including claims, inspections, and payment history, feeds the next underwriting review."
+          ]
+        }
+      ],
+      "diagrams": [
+        {
+          "title": "Policy lifecycle at a glance",
+          "caption": "The main path runs top to bottom. Side branches show where a policy can end early or leave the insurer.",
+          "mermaidSource": "flowchart TD\r\n  A[\"Quote request\"] --> B{\"Underwriting review\"}\r\n  B -- \"Declined\" --> X[\"No coverage offered\"]\r\n  B -- \"Approved\" --> C[\"Bind coverage and take first payment\"]\r\n  C --> D[\"Issue policy and declarations page\"]\r\n  D --> E[\"Policy in force\"]\r\n  E --> F[\"Endorsements and mid-term changes\"]\r\n  F --> E\r\n  E --> G{\"Post-bind check passed?\"}\r\n  G -- \"No\" --> K[\"Cancellation\"]\r\n  G -- \"Yes\" --> H[\"Renewal review\"]\r\n  E -- \"Missed payment or insured request\" --> K\r\n  H --> I{\"Offer renewal?\"}\r\n  I -- \"No\" --> N[\"Non-renewal notice\"]\r\n  I -- \"Yes\" --> J{\"Policyholder pays?\"}\r\n  J -- \"Yes\" --> E\r\n  J -- \"No\" --> L[\"Lapse\"]\r\n  N --> M[\"Shop other insurers or the residual market\"]\r\n  L --> M"
+        },
+        {
+          "title": "Policy statuses",
+          "caption": "The status a policy record moves through in a policy administration system.",
+          "mermaidSource": "stateDiagram-v2\r\n  [*] --> Quoted\r\n  Quoted --> Bound: Application signed and paid\r\n  Quoted --> [*]: Quote expires or is declined\r\n  Bound --> InForce: Policy issued\r\n  InForce --> InForce: Endorsement\r\n  InForce --> PendingCancel: Missed payment\r\n  PendingCancel --> InForce: Paid before the deadline\r\n  PendingCancel --> Cancelled: Notice period ends\r\n  InForce --> Cancelled: Insured or insurer cancels\r\n  Cancelled --> InForce: Reinstated\r\n  InForce --> Renewed: Renewal offer paid\r\n  Renewed --> InForce: New term starts\r\n  InForce --> Expired: Non-renewed or not paid\r\n  Cancelled --> [*]\r\n  Expired --> [*]"
+        }
+      ]
+    },
+    "realWorldExamples": [
+      {
+        "name": "ACORD application forms",
+        "note": "Standard industry forms, such as the ACORD 125 commercial application, that agents use to submit a risk to insurers."
+      },
+      {
+        "name": "Guidewire PolicyCenter and Duck Creek Policy",
+        "note": "Policy administration systems many carriers use to quote, issue, endorse, renew, and cancel policies."
+      },
+      {
+        "name": "California wildfire non-renewal moratoriums",
+        "note": "After major wildfires, California's insurance commissioner has barred insurers from non-renewing homes in nearby ZIP codes for one year."
+      },
+      {
+        "name": "Lender force-placed insurance",
+        "note": "Coverage a mortgage servicer buys when a borrower's policy lapses, usually at a higher price than a regular policy."
+      }
+    ],
+    "workedExamples": []
+  },
+  "insurance-math": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "NAIC Annual Statement, Schedule P",
+        "note": "The statutory filing where every U.S. P&C insurer reports loss development triangles by line of business."
+      },
+      {
+        "name": "Berkshire Hathaway's float",
+        "note": "Warren Buffett's shareholder letters explain how premium held before claims are paid funds investments."
+      },
+      {
+        "name": "AM Best industry reports",
+        "note": "Regular reports on U.S. P&C combined ratios, reserve development, and results by line."
+      },
+      {
+        "name": "Hurricane Andrew (1992)",
+        "note": "Losses far above what insurers expected pushed the industry to adopt catastrophe models for pricing and reinsurance."
+      }
+    ],
+    "workedExamples": [
+      {
+        "title": "Written vs. earned premium",
+        "formula": "Earned premium = written premium × (months of coverage provided ÷ months in the term)",
+        "scenario": "A homeowner buys a 12-month policy on April 1 for $1,200. The insurer closes its books on December 31.",
+        "lines": [
+          {
+            "label": "Written premium (billed on April 1)",
+            "value": "$1,200"
+          },
+          {
+            "label": "Months of coverage provided by December 31",
+            "value": "9 of 12"
+          },
+          {
+            "label": "Earned premium: $1,200 × 9 ÷ 12",
+            "value": "$900"
+          },
+          {
+            "label": "Unearned premium: $1,200 − $900",
+            "value": "$300"
+          }
+        ],
+        "answer": "By year end the insurer has earned $900 and holds a $300 unearned premium reserve.",
+        "takeaway": "The insurer can't count the $300 as income yet. It still owes three months of coverage, and it would refund that amount if the policy were cancelled."
+      },
+      {
+        "title": "Incurred losses",
+        "formula": "Incurred losses = losses paid + change in case reserves + change in IBNR reserves",
+        "scenario": "During the year an insurer pays $50 million in claims. Its case reserves on open claims rise by $8 million. Its estimate of claims that have happened but are not yet reported (IBNR) rises by $4 million.",
+        "lines": [
+          {
+            "label": "Losses paid",
+            "value": "$50M"
+          },
+          {
+            "label": "Increase in case reserves",
+            "value": "+ $8M"
+          },
+          {
+            "label": "Increase in IBNR reserves",
+            "value": "+ $4M"
+          },
+          {
+            "label": "Incurred losses",
+            "value": "$62M"
+          }
+        ],
+        "answer": "Incurred losses for the year are $62 million, not the $50 million paid.",
+        "takeaway": "Paid losses lag behind reality. Incurred losses count the cost of every claim that belongs to the year, including what will be paid later."
+      },
+      {
+        "title": "Loss ratio, expense ratio, and combined ratio",
+        "formula": "Combined ratio = (incurred losses + loss adjustment expense + underwriting expense) ÷ earned premium",
+        "scenario": "The same insurer earned $100 million in premium. It spent $8 million handling claims (adjusters, lawyers, inspections) and $28 million on commissions, salaries, and premium taxes.",
+        "lines": [
+          {
+            "label": "Loss and LAE ratio: ($62M + $8M) ÷ $100M",
+            "value": "70%"
+          },
+          {
+            "label": "Expense ratio: $28M ÷ $100M",
+            "value": "28%"
+          },
+          {
+            "label": "Combined ratio: 70% + 28%",
+            "value": "98%"
+          },
+          {
+            "label": "Underwriting profit: $100M − $62M − $8M − $28M",
+            "value": "$2M"
+          }
+        ],
+        "answer": "The combined ratio is 98%, so the insurer kept 2 cents of underwriting profit per premium dollar.",
+        "takeaway": "Below 100% means underwriting made money. Above 100% means the insurer paid out more in claims and costs than it earned in premium. Published statutory figures divide expenses by written premium instead of earned, so the numbers differ slightly."
+      },
+      {
+        "title": "Making money with a combined ratio over 100%",
+        "formula": "Operating income = underwriting result + investment income",
+        "scenario": "A bad hail year pushes the combined ratio to 103% on $100 million of earned premium. The insurer holds $250 million of invested assets, mostly premium and reserves waiting to be paid out as claims (the float). Those assets earn 3%.",
+        "lines": [
+          {
+            "label": "Underwriting loss: $100M × (100% − 103%)",
+            "value": "− $3.0M"
+          },
+          {
+            "label": "Investment income: $250M × 3%",
+            "value": "+ $7.5M"
+          },
+          {
+            "label": "Operating income before tax",
+            "value": "$4.5M"
+          }
+        ],
+        "answer": "The insurer still makes $4.5 million because investment income covers the underwriting loss.",
+        "takeaway": "Lines with slow-paying claims, such as liability and workers' comp, hold money longer and earn more on it. That is why they can run combined ratios above 100% and still be profitable. Fast-paying property lines have far less room."
+      },
+      {
+        "title": "Loss development and IBNR",
+        "formula": "Ultimate losses = reported losses × age-to-ultimate factor; IBNR = ultimate − reported",
+        "scenario": "For claims from accident year 2024, reported losses (paid plus case reserves) are $40 million at 12 months. History shows this line keeps growing: ×1.15 from 12 to 24 months, ×1.05 from 24 to 36 months, and ×1.035 after that.",
+        "lines": [
+          {
+            "label": "Age-to-ultimate factor: 1.15 × 1.05 × 1.035",
+            "value": "1.25"
+          },
+          {
+            "label": "Ultimate losses: $40M × 1.25",
+            "value": "$50M"
+          },
+          {
+            "label": "IBNR reserve: $50M − $40M",
+            "value": "$10M"
+          }
+        ],
+        "answer": "The actuary expects the year to cost $50 million in total and books $10 million of IBNR.",
+        "takeaway": "Claims keep coming in and growing for years after an accident year ends. A loss development triangle shows that pattern, and the factors drawn from it turn today's numbers into an estimate of the final cost."
+      },
+      {
+        "title": "Home claim: ACV, RCV, and recoverable depreciation",
+        "formula": "ACV = replacement cost − depreciation; first payment = ACV − deductible",
+        "scenario": "A hailstorm ruins a 10-year-old roof that should last 25 years. A new roof costs $20,000. The policy pays replacement cost and has a $2,000 deductible.",
+        "lines": [
+          {
+            "label": "Replacement cost value (RCV)",
+            "value": "$20,000"
+          },
+          {
+            "label": "Depreciation: 10 ÷ 25 × $20,000",
+            "value": "− $8,000"
+          },
+          {
+            "label": "Actual cash value (ACV)",
+            "value": "$12,000"
+          },
+          {
+            "label": "First payment: $12,000 − $2,000 deductible",
+            "value": "$10,000"
+          },
+          {
+            "label": "Recoverable depreciation, paid after the roof is replaced",
+            "value": "$8,000"
+          },
+          {
+            "label": "Total paid by the insurer",
+            "value": "$18,000"
+          }
+        ],
+        "answer": "The homeowner gets $10,000 now and $8,000 more once the roof is replaced. They pay the $2,000 deductible.",
+        "takeaway": "Holding back depreciation until repairs are done makes sure the money goes into the home. If the homeowner never replaces the roof, the insurer pays only the ACV."
+      },
+      {
+        "title": "Commercial property coinsurance penalty",
+        "formula": "Payment = (insurance carried ÷ insurance required) × loss − deductible",
+        "scenario": "A building is worth $1,000,000. The policy has an 80% coinsurance clause, so the owner must insure at least $800,000. The owner bought only $600,000 of coverage. A fire causes a $200,000 loss, and the deductible is $5,000.",
+        "lines": [
+          {
+            "label": "Insurance required: 80% × $1,000,000",
+            "value": "$800,000"
+          },
+          {
+            "label": "Ratio carried to required: $600,000 ÷ $800,000",
+            "value": "75%"
+          },
+          {
+            "label": "Covered share of the loss: 75% × $200,000",
+            "value": "$150,000"
+          },
+          {
+            "label": "Payment after the $5,000 deductible",
+            "value": "$145,000"
+          }
+        ],
+        "answer": "The insurer pays $145,000. The owner absorbs $55,000 even though the loss is well under the policy limit.",
+        "takeaway": "Coinsurance pushes owners to insure close to full value. Underinsuring saves premium, but every partial loss is then paid in proportion."
+      }
+    ]
+  },
+  "homeowners": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "ISO HO 00 03 (HO-3) form",
+        "note": "The standard special-form homeowners policy that most U.S. insurers use or adapt."
+      },
+      {
+        "name": "State Farm",
+        "note": "The largest writer of homeowners insurance in the U.S. by premium."
+      },
+      {
+        "name": "Citizens Property Insurance Corporation",
+        "note": "Florida's state-created insurer of last resort for homeowners who can't find coverage in the private market."
+      },
+      {
+        "name": "California FAIR Plan",
+        "note": "A state-mandated pool that provides basic fire coverage for homes that private insurers won't write."
+      }
+    ],
+    "workedExamples": []
+  },
+  "personal-auto": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Progressive Snapshot",
+        "note": "A telematics program that prices auto coverage partly on measured driving behavior."
+      },
+      {
+        "name": "State Farm, Progressive, and GEICO",
+        "note": "The three largest U.S. personal auto insurers by premium."
+      },
+      {
+        "name": "Michigan no-fault reform (2019)",
+        "note": "A law that ended mandatory unlimited lifetime medical PIP and let drivers choose lower PIP levels."
+      },
+      {
+        "name": "ISO Personal Auto Policy (PP 00 01)",
+        "note": "The standard personal auto form many insurers base their contracts on."
+      }
+    ],
+    "workedExamples": []
+  },
+  "personal-umbrella": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Chubb Masterpiece",
+        "note": "A high-net-worth program that packages home, auto, and high-limit excess liability coverage."
+      },
+      {
+        "name": "ISO Personal Umbrella Liability Policy (DL 98 01)",
+        "note": "The standard personal umbrella form available to insurers."
+      },
+      {
+        "name": "Dog-bite liability claims",
+        "note": "One of the largest sources of homeowners liability losses, and a common reason umbrella coverage is triggered."
+      }
+    ],
+    "workedExamples": []
+  },
+  "flood": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "National Flood Insurance Program (NFIP)",
+        "note": "The FEMA-run program that writes most U.S. residential flood policies."
+      },
+      {
+        "name": "Risk Rating 2.0",
+        "note": "The NFIP pricing method rolled out in 2021 and 2022, which prices each home on its own flood risk instead of mainly its flood zone."
+      },
+      {
+        "name": "Hurricane Harvey (2017)",
+        "note": "Most flooded Houston homes had no flood insurance, which showed how wide the flood protection gap is."
+      },
+      {
+        "name": "Neptune Flood",
+        "note": "A private flood insurance provider that offers limits above NFIP caps."
+      }
+    ],
+    "workedExamples": []
+  },
+  "commercial-property": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "ISO CP 00 10 Building and Personal Property Coverage Form",
+        "note": "The standard form that most U.S. commercial property policies build on."
+      },
+      {
+        "name": "FM Global",
+        "note": "A mutual insurer known for covering large \"highly protected\" properties and funding engineering research on loss prevention."
+      },
+      {
+        "name": "COVID-19 business interruption lawsuits",
+        "note": "Most courts ruled the pandemic did not cause the direct physical loss these policies require, so most claims were denied."
+      },
+      {
+        "name": "The Hartford's Spectrum BOP",
+        "note": "A business owners policy that bundles property and liability coverage for small businesses."
+      }
+    ],
+    "workedExamples": []
+  },
+  "general-liability": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "ISO CG 00 01 Commercial General Liability form",
+        "note": "The standard occurrence-based CGL form used across the U.S. market."
+      },
+      {
+        "name": "Certificates of insurance (ACORD 25)",
+        "note": "The form contractors and vendors hand clients to prove they carry liability coverage."
+      },
+      {
+        "name": "Additional insured endorsements in construction",
+        "note": "General contractors require subcontractors to add them as additional insureds on their CGL policies."
+      }
+    ],
+    "workedExamples": []
+  },
+  "workers-compensation": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "NCCI",
+        "note": "The National Council on Compensation Insurance, which manages class codes, loss costs, and experience mods in most states."
+      },
+      {
+        "name": "Monopolistic state funds",
+        "note": "North Dakota, Ohio, Washington, and Wyoming require employers to buy workers' comp from the state fund."
+      },
+      {
+        "name": "State Compensation Insurance Fund (California)",
+        "note": "A state-created insurer that competes with private carriers and is one of the largest workers' comp writers in California."
+      },
+      {
+        "name": "Texas non-subscribers",
+        "note": "Texas lets private employers opt out of workers' comp, so some cover injuries through their own benefit plans instead."
+      }
+    ],
+    "workedExamples": []
+  },
+  "commercial-auto": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "MCS-90 endorsement",
+        "note": "A federally required endorsement that guarantees payment to the public for interstate motor carriers' accidents."
+      },
+      {
+        "name": "Progressive Commercial",
+        "note": "The largest U.S. commercial auto insurer by premium, with a large small-fleet and trucking book."
+      },
+      {
+        "name": "Nuclear verdicts against trucking companies",
+        "note": "Jury awards of $10 million or more in trucking crash cases have pushed up commercial auto rates."
+      }
+    ],
+    "workedExamples": []
+  },
+  "cyber": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "NotPetya (2017)",
+        "note": "A destructive malware attack that led to Merck's long court fight over whether a property policy's war exclusion applied."
+      },
+      {
+        "name": "Lloyd's state-backed attack exclusions",
+        "note": "Since 2023 Lloyd's has required cyber policies to exclude losses from state-backed cyber attacks."
+      },
+      {
+        "name": "Colonial Pipeline ransomware (2021)",
+        "note": "A ransomware attack that shut down a major U.S. fuel pipeline and brought cyber risk to public attention."
+      },
+      {
+        "name": "Coalition",
+        "note": "A cyber insurance provider that pairs coverage with security scanning and alerts for policyholders."
+      }
+    ],
+    "workedExamples": []
+  },
+  "policyholder": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "A homeowner insured by State Farm or Allstate",
+        "note": "A typical personal-lines policyholder."
+      },
+      {
+        "name": "A small business owner with a BOP",
+        "note": "A typical commercial policyholder."
+      },
+      {
+        "name": "A municipality insured through a risk pool",
+        "note": "Public entities often pool liability and property risk together."
+      },
+      {
+        "name": "A condo association",
+        "note": "A group policyholder that buys a master policy for shared property."
+      }
+    ],
+    "workedExamples": []
+  },
+  "agent-broker": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "State Farm and Allstate agents",
+        "note": "Captive agents who sell one carrier's products."
+      },
+      {
+        "name": "Marsh McLennan Agency and Aon",
+        "note": "Large brokers that place commercial and specialty risks."
+      },
+      {
+        "name": "Gallagher and Brown & Brown",
+        "note": "Major U.S. independent agencies and brokerages."
+      },
+      {
+        "name": "Lloyd's brokers",
+        "note": "Specialist brokers who place risks with Lloyd's syndicates."
+      }
+    ],
+    "workedExamples": []
+  },
+  "insurer": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "State Farm",
+        "note": "The largest U.S. personal-lines P&C writer by premium."
+      },
+      {
+        "name": "Progressive and GEICO",
+        "note": "Large auto insurers known for direct-to-consumer sales."
+      },
+      {
+        "name": "Chubb and Travelers",
+        "note": "Major commercial and high-net-worth carriers."
+      },
+      {
+        "name": "Berkshire Hathaway Specialty Insurance",
+        "note": "A large specialty arm of Berkshire Hathaway."
+      }
+    ],
+    "workedExamples": []
+  },
+  "underwriter": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Commercial property underwriter at a carrier like Chubb",
+        "note": "Reviews submissions and sets terms for large property risks."
+      },
+      {
+        "name": "Lloyd's syndicate underwriters",
+        "note": "Underwrite specialty and catastrophe risks at the Lloyd's market."
+      },
+      {
+        "name": "Guidewire PolicyCenter",
+        "note": "A widely used system that supports underwriting rules and referrals."
+      },
+      {
+        "name": "Verisk ISO loss-cost data",
+        "note": "Reference data that underwriters use to price and select risks."
+      }
+    ],
+    "workedExamples": []
+  },
+  "claims-adjuster": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Staff adjusters at State Farm and Allstate",
+        "note": "Employee adjusters who handle claims directly."
+      },
+      {
+        "name": "Crawford & Company",
+        "note": "A large independent adjusting firm used after catastrophes."
+      },
+      {
+        "name": "Sedgwick",
+        "note": "A global claims management and adjusting company."
+      },
+      {
+        "name": "Public adjusters",
+        "note": "Licensed adjusters hired by the policyholder, not the insurer."
+      }
+    ],
+    "workedExamples": []
+  },
+  "reinsurer": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Munich Re and Swiss Re",
+        "note": "The two largest reinsurers in the world."
+      },
+      {
+        "name": "Hannover Re and SCOR",
+        "note": "Other major global reinsurers."
+      },
+      {
+        "name": "Lloyd's of London",
+        "note": "A market where syndicates write a large share of reinsurance."
+      },
+      {
+        "name": "Catastrophe bonds",
+        "note": "Insurance-linked securities that move peak risk to capital markets investors."
+      }
+    ],
+    "workedExamples": []
+  },
+  "regulator": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "California Department of Insurance",
+        "note": "Regulates rates and market conduct in the largest U.S. state market."
+      },
+      {
+        "name": "New York DFS",
+        "note": "The Department of Financial Services supervises insurers licensed in New York."
+      },
+      {
+        "name": "NAIC",
+        "note": "The National Association of Insurance Commissioners sets model laws and reporting standards."
+      },
+      {
+        "name": "Federal Insurance Office (U.S. Treasury)",
+        "note": "Monitors the industry and advises on federal policy."
+      }
+    ],
+    "workedExamples": []
+  },
+  "actuary": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Casualty Actuarial Society (CAS)",
+        "note": "The professional body for P&C actuaries."
+      },
+      {
+        "name": "Milliman and Oliver Wyman",
+        "note": "Consulting firms that provide reserving and pricing analysis."
+      },
+      {
+        "name": "Verisk ISO loss costs",
+        "note": "Advisory loss costs that many carriers use in their rate models."
+      },
+      {
+        "name": "Chain-ladder method",
+        "note": "A standard technique for projecting ultimate losses from reported data."
+      }
+    ],
+    "workedExamples": []
+  },
+  "third-party-claimant": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "A driver injured by an insured driver",
+        "note": "The classic auto liability third-party claimant."
+      },
+      {
+        "name": "A customer who slips in an insured store",
+        "note": "A common general liability claim."
+      },
+      {
+        "name": "A neighbor whose fence is damaged by an insured's tree",
+        "note": "A homeowners liability property damage claim."
+      },
+      {
+        "name": "A pedestrian hit by a delivery van",
+        "note": "A commercial auto bodily injury claim."
+      }
+    ],
+    "workedExamples": []
+  },
+  "mortgagee-lienholder": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Wells Fargo and Rocket Mortgage",
+        "note": "Large mortgage servicers named on homeowners policies."
+      },
+      {
+        "name": "Ally Financial and Toyota Financial Services",
+        "note": "Auto lenders listed as lienholders on auto policies."
+      },
+      {
+        "name": "Fannie Mae and Freddie Mac",
+        "note": "Set insurance requirements for the loans they back."
+      },
+      {
+        "name": "Lender-placed (force-placed) insurance",
+        "note": "Coverage a lender buys when the borrower's policy lapses."
+      }
+    ],
+    "workedExamples": []
+  },
+  "investors-shareholders": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "Berkshire Hathaway",
+        "note": "A conglomerate with large P&C holdings including GEICO."
+      },
+      {
+        "name": "Progressive Corporation (NYSE: PGR)",
+        "note": "A publicly traded auto insurer."
+      },
+      {
+        "name": "Chubb Limited (NYSE: CB)",
+        "note": "A publicly traded global P&C insurer."
+      },
+      {
+        "name": "Mutual policyholders",
+        "note": "At mutuals such as State Farm, the policyholders are the owners."
+      }
+    ],
+    "workedExamples": []
+  },
+  "rating-agency": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "AM Best",
+        "note": "The rating agency most focused on insurers, with letter grades such as A++ to D."
+      },
+      {
+        "name": "S&P Global Ratings",
+        "note": "Publishes insurer financial strength ratings."
+      },
+      {
+        "name": "Moody's",
+        "note": "Rates insurers and the debt they issue."
+      },
+      {
+        "name": "Fitch Ratings",
+        "note": "Rates insurers and monitors sector outlooks."
+      }
+    ],
+    "workedExamples": []
+  },
+  "claims-vendors": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "CCC Intelligent Solutions",
+        "note": "Provides auto damage estimating and total-loss valuation."
+      },
+      {
+        "name": "Servpro and ServiceMaster Restore",
+        "note": "Water and fire restoration contractors."
+      },
+      {
+        "name": "Copart and IAA",
+        "note": "Salvage auction companies for total-loss vehicles."
+      },
+      {
+        "name": "Safelite",
+        "note": "A glass repair and replacement provider used in many auto programs."
+      }
+    ],
+    "workedExamples": []
+  },
+  "restoration-contractor": {
+    "guide": null,
+    "realWorldExamples": [
+      {
+        "name": "SERVPRO franchise network",
+        "note": "A franchised water, fire, and mold restoration network that many insurers use for emergency mitigation."
+      },
+      {
+        "name": "ServiceMaster Restore",
+        "note": "A restoration brand that handles water, fire, and storm losses for homeowners and businesses."
+      },
+      {
+        "name": "Paul Davis Restoration",
+        "note": "A franchised restoration company that handles fire, water, and storm damage repair."
+      },
+      {
+        "name": "Direction to pay",
+        "note": "A document that lets the insurer pay the restoration contractor directly, instead of the policyholder."
+      }
+    ],
+    "workedExamples": []
+  }
+}
